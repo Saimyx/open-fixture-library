@@ -1,31 +1,31 @@
 {
   "$schema": "https://raw.githubusercontent.com/OpenLightingProject/open-fixture-library/master/schemas/fixture.json",
-  "name": "EclExpo Flood 150FC",
+  "name": "EclExpo Flood 300FC",
   "categories": ["Color Changer"],
   "meta": {
     "authors": ["Manu"],
-    "createDate": "2025-08-04",
-    "lastModifyDate": "2025-08-04"
+    "createDate": "2025-08-05",
+    "lastModifyDate": "2025-08-05"
   },
   "comment": "Asymmetric RGBW LED floodlight",
   "links": {
     "manual": [
-      "https://support.musiclights.it/ajx.php?usst=1&docs=50652&ID_USER="
+      "https://support.musiclights.it/ajx.php?usst=1&docs=49595&ID_USER="
     ],
     "productPage": [
-      "https://www.prolights.it/product/ECLEXPOFL150FC"
+      "https://www.prolights.it/product/ECLEXPOFL300FC"
     ],
     "video": [
-      "https://www.youtube.com/watch?v=US2P_4o6JPc"
+      "https://www.youtube.com/watch?v=sYc2TyVM67Y"
     ]
   },
   "rdm": {
-    "modelId": 53545
+    "modelId": 53543
   },
   "physical": {
-    "dimensions": [283, 273, 176],
-    "weight": 3.2,
-    "power": 175,
+    "dimensions": [391, 192, 208],
+    "weight": 5.2,
+    "power": 300,
     "DMXconnector": "5-pin",
     "bulb": {
       "type": "LED"
